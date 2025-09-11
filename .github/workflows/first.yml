@@ -1,0 +1,13 @@
+    name: Hello World Workflow
+
+    on: [push] # Trigger on any push event
+
+    jobs:
+      greet:
+        runs-on: ubuntu-latest # Run on an Ubuntu virtual machine
+        steps:
+          - name: Checkout repository code
+            uses: actions/checkout@v4 # Action to clone your repository
+
+          - name: Say Hello
+            run: echo "Hello, GitHub Actions!" # Run a shell command
